@@ -1,0 +1,45 @@
+# Секреты и ключи
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials.json
+secrets.json
+token.json
+
+# Streamlit secrets
+.streamlit/secrets.toml
+
+# Локальные данные и кэш RAG
+data/chroma_db/
+data/chunks.jsonl
+data/*.db
+data/eval_results.json
+
+# Виртуальные окружения
+venv/
+venv_py311/
+.venv/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# IDE / OS
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Логи и временные файлы
+*.log
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
